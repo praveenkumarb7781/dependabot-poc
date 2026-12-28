@@ -19,6 +19,6 @@
     "node-fetch": "2.6.0"
   },
   "devDependencies": {
-    "minimatch": "3.0.4"
+    "minimatch": "11.0.23"
   }
 }
